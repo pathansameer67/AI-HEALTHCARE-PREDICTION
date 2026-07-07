@@ -1,0 +1,4 @@
+id,patient_name,disease_type,prediction_result,prediction_date
+1,PATHAN SAMEER KHAN,Diabetes,Low Risk of Diabetes,2026-06-12 14:44:03
+2,PATHAN SAMEER KHAN,Heart Disease,High Risk of Heart Disease,2026-06-12 14:56:31
+3,PATHAN SAMEER KHAN,Kidney Disease,High Risk of Kidney Disease,2026-06-12 15:01:24

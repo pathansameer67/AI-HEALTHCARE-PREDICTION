@@ -1,0 +1,139 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Heart Disease Prediction</h2>
+
+<form method="POST">
+
+    <input type="number"
+           name="age"
+           class="form-control mb-3"
+           placeholder="Age"
+           required>
+
+    <select name="sex"
+            class="form-control mb-3"
+            required>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+
+    <select name="dataset"
+            class="form-control mb-3"
+            required>
+        <option value="Cleveland">Cleveland</option>
+    </select>
+
+    <select name="cp"
+            class="form-control mb-3"
+            required>
+        <option value="typical angina">Typical Angina</option>
+        <option value="atypical angina">Atypical Angina</option>
+        <option value="non-anginal">Non-Anginal Pain</option>
+        <option value="asymptomatic">Asymptomatic</option>
+    </select>
+
+    <input type="number"
+           name="trestbps"
+           class="form-control mb-3"
+           placeholder="Resting Blood Pressure"
+           required>
+
+    <input type="number"
+           name="chol"
+           class="form-control mb-3"
+           placeholder="Cholesterol"
+           required>
+
+    <select name="fbs"
+            class="form-control mb-3"
+            required>
+        <option value="False">False</option>
+        <option value="True">True</option>
+    </select>
+
+    <select name="restecg"
+            class="form-control mb-3"
+            required>
+        <option value="normal">Normal</option>
+        <option value="lv hypertrophy">LV Hypertrophy</option>
+        <option value="st-t abnormality">ST-T Abnormality</option>
+    </select>
+
+    <input type="number"
+           name="thalch"
+           class="form-control mb-3"
+           placeholder="Maximum Heart Rate"
+           required>
+
+    <select name="exang"
+            class="form-control mb-3"
+            required>
+        <option value="False">False</option>
+        <option value="True">True</option>
+    </select>
+
+    <input type="number"
+           step="0.1"
+           name="oldpeak"
+           class="form-control mb-3"
+           placeholder="Old Peak"
+           required>
+
+    <select name="slope"
+            class="form-control mb-3"
+            required>
+        <option value="upsloping">Upsloping</option>
+        <option value="flat">Flat</option>
+        <option value="downsloping">Downsloping</option>
+    </select>
+
+    <input type="number"
+           name="ca"
+           class="form-control mb-3"
+           placeholder="Number of Major Vessels"
+           required>
+
+    <select name="thal"
+            class="form-control mb-3"
+            required>
+        <option value="normal">Normal</option>
+        <option value="fixed defect">Fixed Defect</option>
+        <option value="reversable defect">Reversible Defect</option>
+    </select>
+
+    <button class="btn btn-danger">
+        Predict Heart Disease
+    </button>
+
+</form>
+
+{% if result %}
+
+<hr>
+
+<div class="alert alert-warning">
+
+    <h4>{{ result }}</h4>
+
+</div>
+
+{% endif %}
+
+{% if recommendation %}
+
+<hr>
+
+<div class="alert alert-success">
+
+    <h4>Treatment Recommendation</h4>
+
+    <pre>{{ recommendation }}</pre>
+
+</div>
+
+{% endif %}
+
+{% endblock %}
+

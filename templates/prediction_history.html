@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Prediction History</h2>
+
+<a href="/export_history"
+   class="btn btn-success mb-3">
+   Download CSV Report
+</a>
+
+<table class="table table-bordered table-striped">
+
+    <thead>
+
+        <tr>
+            <th>ID</th>
+            <th>Patient</th>
+            <th>Disease</th>
+            <th>Result</th>
+            <th>Date</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+    {% for row in history %}
+
+        <tr>
+
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>{{ row[4] }}</td>
+
+        </tr>
+
+    {% endfor %}
+
+    </tbody>
+
+</table>
+
+{% endblock %}

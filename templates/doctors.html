@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Add Doctor</h2>
+
+<form method="POST">
+
+    <input type="text"
+           name="name"
+           class="form-control mb-3"
+           placeholder="Doctor Name"
+           required>
+
+    <input type="text"
+           name="specialization"
+           class="form-control mb-3"
+           placeholder="Specialization"
+           required>
+
+    <input type="number"
+           name="experience"
+           class="form-control mb-3"
+           placeholder="Years of Experience"
+           required>
+
+    <input type="text"
+           name="available_slots"
+           class="form-control mb-3"
+           placeholder="Available Slots"
+           required>
+
+    <button class="btn btn-primary">
+        Add Doctor
+    </button>
+
+</form>
+
+{% endblock %}
